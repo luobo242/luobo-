@@ -1,0 +1,4 @@
+interface:
+  display_name: "高中地理学情诊断"
+  short_description: "面向西藏高中地理的成绩、命题、学情与循证教学诊断分析工具"
+  default_prompt: "Use $high-school-geography-learning-diagnosis to analyze a high-school geography class assessment and create an evidence-based diagnostic report."
